@@ -5,5 +5,5 @@
  * pedir licencia (modo libre), para que puedas seguir probando sin Firebase. */
 window.LICENSE_CONFIG = {
   PROJECT_ID:
-  API_KEY: 'AIzaSyCQqnBm_va2Qm8QhTPQBO8e6E5WtqHL4uo'
+  API_KEY:
 };
